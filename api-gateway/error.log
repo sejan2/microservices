@@ -1,0 +1,6 @@
+{"level":"error","message":"proxy err : getaddrinfo ENOTFOUND 3001","service":"api-gateway"}
+{"level":"error","message":"proxy err : getaddrinfo ENOTFOUND 3001","service":"api-gateway"}
+{"level":"error","message":"proxy err : getaddrinfo ENOTFOUND 3001","service":"api-gateway"}
+{"level":"error","message":"proxy err : getaddrinfo ENOTFOUND 3001","service":"api-gateway"}
+{"level":"error","message":"proxy err : ","service":"api-gateway"}
+{"level":"error","message":"Proxy error: ","service":"api-gateway"}

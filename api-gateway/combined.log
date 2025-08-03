@@ -1,0 +1,128 @@
+{"level":"info","message":"Api is running on :3000","service":"api-gateway"}
+{"level":"info","message":"identity is running on :3001","service":"api-gateway"}
+{"level":"info","message":"Redis is running on :redis://localhost:6379","service":"api-gateway"}
+{"level":"info","message":"Recieved POST request to /v1/auth/register","service":"api-gateway"}
+{"level":"info","message":"Req body [object Object]","service":"api-gateway"}
+{"level":"info","message":"Recieved POST request to /v1/auth/register","service":"api-gateway"}
+{"level":"info","message":"Req body [object Object]","service":"api-gateway"}
+{"level":"info","message":"Recieved POST request to /v1/auth/register","service":"api-gateway"}
+{"level":"info","message":"Req body [object Object]","service":"api-gateway"}
+{"level":"info","message":"Api is running on :3000","service":"api-gateway"}
+{"level":"info","message":"identity is running on :3001","service":"api-gateway"}
+{"level":"info","message":"Redis is running on :redis://localhost:6379","service":"api-gateway"}
+{"level":"info","message":"Recieved POST request to /v1/auth/register","service":"api-gateway"}
+{"level":"info","message":"Req body [object Object]","service":"api-gateway"}
+{"level":"info","message":"Api is running on :3000","service":"api-gateway"}
+{"level":"info","message":"identity is running on :3001","service":"api-gateway"}
+{"level":"info","message":"Redis is running on :redis://localhost:6379","service":"api-gateway"}
+{"level":"info","message":"Recieved POST request to /v1/auth/register","service":"api-gateway"}
+{"level":"info","message":"Req body [object Object]","service":"api-gateway"}
+{"level":"error","message":"proxy err : getaddrinfo ENOTFOUND 3001","service":"api-gateway"}
+{"level":"info","message":"Api is running on :3000","service":"api-gateway"}
+{"level":"info","message":"identity is running on :3001","service":"api-gateway"}
+{"level":"info","message":"Redis is running on :redis://localhost:6379","service":"api-gateway"}
+{"level":"info","message":"Recieved POST request to /v1/auth/register","service":"api-gateway"}
+{"level":"info","message":"Req body [object Object]","service":"api-gateway"}
+{"level":"error","message":"proxy err : getaddrinfo ENOTFOUND 3001","service":"api-gateway"}
+{"level":"info","message":"Recieved POST request to /v1/auth/register","service":"api-gateway"}
+{"level":"info","message":"Req body [object Object]","service":"api-gateway"}
+{"level":"error","message":"proxy err : getaddrinfo ENOTFOUND 3001","service":"api-gateway"}
+{"level":"info","message":"Recieved POST request to /v1/auth/register","service":"api-gateway"}
+{"level":"info","message":"Req body [object Object]","service":"api-gateway"}
+{"level":"error","message":"proxy err : getaddrinfo ENOTFOUND 3001","service":"api-gateway"}
+{"level":"info","message":"Api is running on :3000","service":"api-gateway"}
+{"level":"info","message":"identity is running on :http://localhost:3001","service":"api-gateway"}
+{"level":"info","message":"Redis is running on :redis://localhost:6379","service":"api-gateway"}
+{"level":"info","message":"Recieved POST request to /v1/auth/register","service":"api-gateway"}
+{"level":"info","message":"Req body [object Object]","service":"api-gateway"}
+{"level":"error","message":"proxy err : ","service":"api-gateway"}
+{"level":"info","message":"Recieved POST request to /v1/auth/register","service":"api-gateway"}
+{"level":"info","message":"Req body [object Object]","service":"api-gateway"}
+{"level":"info","message":"Response recieve from identity :404","service":"api-gateway"}
+{"level":"info","message":"Recieved POST request to /v1/auth/register","service":"api-gateway"}
+{"level":"info","message":"Req body [object Object]","service":"api-gateway"}
+{"level":"info","message":"Response recieve from identity :404","service":"api-gateway"}
+{"level":"info","message":"Api is running on :3000","service":"api-gateway"}
+{"level":"info","message":"identity is running on :http://localhost:3001","service":"api-gateway"}
+{"level":"info","message":"Redis is running on :redis://localhost:6379","service":"api-gateway"}
+{"level":"info","message":"Recieved POST request to /v1/auth/register","service":"api-gateway"}
+{"level":"info","message":"Req body [object Object]","service":"api-gateway"}
+{"level":"info","message":"Response recieve from identity :404","service":"api-gateway"}
+{"level":"info","message":"Recieved POST request to /v1/auth/register","service":"api-gateway"}
+{"level":"info","message":"Req body [object Object]","service":"api-gateway"}
+{"level":"info","message":"Response recieve from identity :404","service":"api-gateway"}
+{"level":"info","message":"Api is running on :3000","service":"api-gateway"}
+{"level":"info","message":"identity is running on :http://localhost:3001","service":"api-gateway"}
+{"level":"info","message":"Redis is running on :redis://localhost:6379","service":"api-gateway"}
+{"level":"info","message":"Recieved POST request to /v1/auth/register","service":"api-gateway"}
+{"level":"info","message":"Req body [object Object]","service":"api-gateway"}
+{"level":"info","message":"Response recieve from identity :404","service":"api-gateway"}
+{"level":"info","message":"Api is running on :3000","service":"api-gateway"}
+{"level":"info","message":"identity is running on :http://localhost:3001","service":"api-gateway"}
+{"level":"info","message":"Redis is running on :redis://localhost:6379","service":"api-gateway"}
+{"level":"info","message":"Recieved POST request to /v1/auth/register","service":"api-gateway"}
+{"level":"info","message":"Req body [object Object]","service":"api-gateway"}
+{"level":"info","message":"Response recieve from identity :404","service":"api-gateway"}
+{"level":"info","message":"Api is running on :3000","service":"api-gateway"}
+{"level":"info","message":"identity is running on :http://localhost:3001","service":"api-gateway"}
+{"level":"info","message":"Redis is running on :redis://localhost:6379","service":"api-gateway"}
+{"level":"info","message":"Api is running on :3000","service":"api-gateway"}
+{"level":"info","message":"identity is running on :http://localhost:3001","service":"api-gateway"}
+{"level":"info","message":"Redis is running on :redis://localhost:6379","service":"api-gateway"}
+{"level":"info","message":"Recieved POST request to /v1/auth/register","service":"api-gateway"}
+{"level":"info","message":"Req body [object Object]","service":"api-gateway"}
+{"level":"info","message":"Response recieve from identity :404","service":"api-gateway"}
+{"level":"info","message":"Api is running on :3000","service":"api-gateway"}
+{"level":"info","message":"identity is running on :http://localhost:3001","service":"api-gateway"}
+{"level":"info","message":"Redis is running on :redis://localhost:6379","service":"api-gateway"}
+{"level":"info","message":"Recieved POST request to /v1/auth/register","service":"api-gateway"}
+{"level":"info","message":"Req body [object Object]","service":"api-gateway"}
+{"level":"info","message":"Response recieve from identity :404","service":"api-gateway"}
+{"level":"info","message":"Api is running on :3000","service":"api-gateway"}
+{"level":"info","message":"identity is running on :http://localhost:3001","service":"api-gateway"}
+{"level":"info","message":"Redis is running on :redis://localhost:6379","service":"api-gateway"}
+{"level":"info","message":"Recieved POST request to /v1/auth/register","service":"api-gateway"}
+{"level":"info","message":"Req body [object Object]","service":"api-gateway"}
+{"level":"info","message":"Response recieve from identity :404","service":"api-gateway"}
+{"level":"info","message":"Api is running on :3000","service":"api-gateway"}
+{"level":"info","message":"identity is running on :http://localhost:3001","service":"api-gateway"}
+{"level":"info","message":"Redis is running on :redis://localhost:6379","service":"api-gateway"}
+{"level":"info","message":"Recieved POST request to /v1/auth/register","service":"api-gateway"}
+{"level":"info","message":"Req body [object Object]","service":"api-gateway"}
+{"level":"info","message":"Response recieve from identity :404","service":"api-gateway"}
+{"level":"info","message":"Api is running on :3000","service":"api-gateway"}
+{"level":"info","message":"identity is running on :http://localhost:3001","service":"api-gateway"}
+{"level":"info","message":"Redis is running on :redis://localhost:6379","service":"api-gateway"}
+{"level":"info","message":"Recieved POST request to /v1/auth/register","service":"api-gateway"}
+{"level":"info","message":"Req body [object Object]","service":"api-gateway"}
+{"level":"info","message":"Response received from Identity service: 201","service":"api-gateway"}
+{"level":"info","message":"Recieved POST request to /v1/auth/register","service":"api-gateway"}
+{"level":"info","message":"Req body [object Object]","service":"api-gateway"}
+{"level":"info","message":"Response received from Identity service: 400","service":"api-gateway"}
+{"level":"info","message":"Recieved POST request to /v1/auth/register","service":"api-gateway"}
+{"level":"info","message":"Req body [object Object]","service":"api-gateway"}
+{"level":"info","message":"Response received from Identity service: 400","service":"api-gateway"}
+{"level":"info","message":"Recieved POST request to /v1/auth/register","service":"api-gateway"}
+{"level":"info","message":"Req body [object Object]","service":"api-gateway"}
+{"level":"info","message":"Response received from Identity service: 400","service":"api-gateway"}
+{"level":"info","message":"Recieved POST request to /v1/auth/register","service":"api-gateway"}
+{"level":"info","message":"Req body [object Object]","service":"api-gateway"}
+{"level":"info","message":"Response received from Identity service: 201","service":"api-gateway"}
+{"level":"info","message":"Api is running on :3000","service":"api-gateway"}
+{"level":"info","message":"identity is running on :http://localhost:3001","service":"api-gateway"}
+{"level":"info","message":"Redis is running on :redis://localhost:6379","service":"api-gateway"}
+{"level":"info","message":"Recieved POST request to /v1/auth/register","service":"api-gateway"}
+{"level":"info","message":"Req body [object Object]","service":"api-gateway"}
+{"level":"info","message":"Response received from Identity service: 201","service":"api-gateway"}
+{"level":"info","message":"Api is running on :3000","service":"api-gateway"}
+{"level":"info","message":"identity is running on :http://localhost:3001","service":"api-gateway"}
+{"level":"info","message":"Redis is running on :redis://localhost:6379","service":"api-gateway"}
+{"level":"info","message":"Recieved POST request to /v1/auth/register","service":"api-gateway"}
+{"level":"info","message":"Req body [object Object]","service":"api-gateway"}
+{"level":"error","message":"Proxy error: ","service":"api-gateway"}
+{"level":"info","message":"Recieved POST request to /v1/auth/register","service":"api-gateway"}
+{"level":"info","message":"Req body [object Object]","service":"api-gateway"}
+{"level":"info","message":"Response received from Identity service: 201","service":"api-gateway"}
+{"level":"info","message":"Api is running on :3000","service":"api-gateway"}
+{"level":"info","message":"identity is running on :http://localhost:3001","service":"api-gateway"}
+{"level":"info","message":"Redis is running on :redis://localhost:6379","service":"api-gateway"}
